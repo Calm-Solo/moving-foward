@@ -1,0 +1,41 @@
+[
+  {
+    "id": "promise-grant",
+    "title": "California College Promise Grant",
+    "description": "Free tuition for eligible California residents attending community college.",
+    "requirements": [
+      "California resident",
+      "Meet income requirements",
+      "Enroll in at least 6 units"
+    ],
+    "links": {
+      "learnMore": "https://www.cccco.edu/"
+    }
+  },
+  {
+    "id": "fafsa",
+    "title": "FAFSA (Free Application for Federal Student Aid)",
+    "description": "Federal financial aid application for college students. Required for most grants and loans.",
+    "requirements": [
+      "U.S. citizen or eligible noncitizen",
+      "High school diploma or GED",
+      "Enrollment in eligible program"
+    ],
+    "links": {
+      "learnMore": "https://studentaid.gov/"
+    }
+  },
+  {
+    "id": "workforce-grants",
+    "title": "Workforce Development Grants",
+    "description": "Grants for career training and certificate programs in high-demand fields.",
+    "requirements": [
+      "Meet income requirements",
+      "Enroll in approved program",
+      "Complete application"
+    ],
+    "links": {
+      "learnMore": "https://www.cccco.edu/"
+    }
+  }
+]

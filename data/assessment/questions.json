@@ -1,0 +1,245 @@
+{
+  "questions": [
+    {
+      "id": "work-environment",
+      "question": "What type of work environment do you prefer?",
+      "type": "single",
+      "options": [
+        {
+          "value": "office",
+          "label": "Office / Administrative",
+          "tags": {
+            "workType": ["indoor"],
+            "interests": ["office", "organization"]
+          }
+        },
+        {
+          "value": "outdoor",
+          "label": "Outdoors / Public Service",
+          "tags": {
+            "workType": ["outdoor"],
+            "interests": ["outdoors", "nature", "public-service"]
+          }
+        },
+        {
+          "value": "healthcare",
+          "label": "Healthcare / Public Health",
+          "tags": {
+            "workType": ["indoor", "outdoor"],
+            "interests": ["healthcare", "helping"],
+            "pathway": ["healthcare"]
+          }
+        },
+        {
+          "value": "technology",
+          "label": "Technology / IT",
+          "tags": {
+            "workType": ["indoor"],
+            "interests": ["technology", "problem-solving"],
+            "pathway": ["technical"]
+          }
+        },
+        {
+          "value": "community",
+          "label": "Community Outreach / People Work",
+          "tags": {
+            "workType": ["indoor", "outdoor"],
+            "interests": ["helping", "community"],
+            "strengths": ["communication"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "interests",
+      "question": "What are you most interested in?",
+      "type": "single",
+      "options": [
+        {
+          "value": "helping",
+          "label": "Helping people and making a difference",
+          "tags": {
+            "interests": ["helping", "community"],
+            "strengths": ["empathy", "communication"]
+          }
+        },
+        {
+          "value": "organization",
+          "label": "Organizing and managing information",
+          "tags": {
+            "interests": ["office", "organization"],
+            "strengths": ["attention-to-detail", "organization"]
+          }
+        },
+        {
+          "value": "problem-solving",
+          "label": "Solving technical problems",
+          "tags": {
+            "interests": ["technology", "problem-solving"],
+            "strengths": ["analytical-thinking", "technical-skills"]
+          }
+        },
+        {
+          "value": "nature",
+          "label": "Working with nature and the environment",
+          "tags": {
+            "interests": ["outdoors", "nature"],
+            "workType": ["outdoor"]
+          }
+        },
+        {
+          "value": "leadership",
+          "label": "Leading and teaching others",
+          "tags": {
+            "interests": ["helping", "youth"],
+            "strengths": ["leadership", "communication"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "strengths",
+      "question": "What are your greatest strengths?",
+      "type": "multiple",
+      "options": [
+        {
+          "value": "communication",
+          "label": "Communication",
+          "tags": {
+            "strengths": ["communication"]
+          }
+        },
+        {
+          "value": "organization",
+          "label": "Organization",
+          "tags": {
+            "strengths": ["organization", "attention-to-detail"]
+          }
+        },
+        {
+          "value": "technical-skills",
+          "label": "Technical skills",
+          "tags": {
+            "strengths": ["technical-skills", "analytical-thinking"]
+          }
+        },
+        {
+          "value": "physical-fitness",
+          "label": "Physical fitness",
+          "tags": {
+            "strengths": ["physical-fitness"],
+            "workType": ["outdoor"]
+          }
+        },
+        {
+          "value": "empathy",
+          "label": "Empathy and understanding",
+          "tags": {
+            "strengths": ["empathy", "communication"],
+            "interests": ["helping", "healthcare"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "question": "What is your current education level?",
+      "type": "single",
+      "options": [
+        {
+          "value": "high-school",
+          "label": "High school diploma or GED",
+          "tags": {
+            "education": "high-school"
+          }
+        },
+        {
+          "value": "some-college",
+          "label": "Some college or in progress",
+          "tags": {
+            "education": "high-school"
+          }
+        },
+        {
+          "value": "certificate",
+          "label": "Certificate or vocational training",
+          "tags": {
+            "education": "certificate"
+          }
+        },
+        {
+          "value": "associate",
+          "label": "Associate's degree",
+          "tags": {
+            "education": "associate"
+          }
+        }
+      ]
+    },
+    {
+      "id": "readiness",
+      "question": "How ready are you to start working?",
+      "type": "single",
+      "options": [
+        {
+          "value": "ready-now",
+          "label": "Ready to start immediately",
+          "tags": {
+            "readiness": "ready-now"
+          }
+        },
+        {
+          "value": "student-worker",
+          "label": "Looking for part-time work while in school",
+          "tags": {
+            "readiness": "student-worker",
+            "pathway": ["student-assistant"]
+          }
+        },
+        {
+          "value": "need-training",
+          "label": "Want to get training first",
+          "tags": {
+            "readiness": "need-training",
+            "pathway": ["certificate"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "values",
+      "question": "What matters most to you in a career?",
+      "type": "single",
+      "options": [
+        {
+          "value": "stability",
+          "label": "Stability and benefits",
+          "tags": {
+            "interests": ["office", "organization"]
+          }
+        },
+        {
+          "value": "growth",
+          "label": "Career growth and advancement",
+          "tags": {
+            "pathway": ["student-assistant"]
+          }
+        },
+        {
+          "value": "impact",
+          "label": "Making a positive impact",
+          "tags": {
+            "interests": ["helping", "community"]
+          }
+        },
+        {
+          "value": "flexibility",
+          "label": "Flexible schedule",
+          "tags": {
+            "pathway": ["student-assistant", "seasonal"]
+          }
+        }
+      ]
+    }
+  ]
+}

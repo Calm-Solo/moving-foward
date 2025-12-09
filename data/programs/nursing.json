@@ -1,0 +1,15 @@
+[
+  {
+    "id": "nursing-community-college",
+    "title": "Community College to RN Programs",
+    "description": "Pathways from community college to registered nursing through California community colleges. Many programs offer financial aid and flexible scheduling.",
+    "requirements": [
+      "High school diploma or GED",
+      "Prerequisites in biology and chemistry",
+      "Application to nursing program"
+    ],
+    "links": {
+      "learnMore": "https://www.cccco.edu/"
+    }
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "admin-assistant",
+    "title": "Administrative Assistant Certificate",
+    "description": "Certificate program preparing students for office and administrative support roles.",
+    "duration": "6-12 months",
+    "links": {
+      "learnMore": "#"
+    }
+  },
+  {
+    "id": "medical-assistant",
+    "title": "Medical Assistant Certificate",
+    "description": "Certificate program for medical office support and patient care assistance.",
+    "duration": "9-18 months",
+    "links": {
+      "learnMore": "#"
+    }
+  },
+  {
+    "id": "it-support",
+    "title": "IT Support Certificate",
+    "description": "Certificate program for IT help desk and technical support roles.",
+    "duration": "6-12 months",
+    "links": {
+      "learnMore": "#"
+    }
+  }
+]

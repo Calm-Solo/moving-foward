@@ -1,0 +1,100 @@
+[
+  {
+    "id": "state-office-assistant",
+    "title": "Office Assistant",
+    "departmentType": "state",
+    "departmentName": "Department of Health Services",
+    "category": "administrative",
+    "salaryRange": {
+      "min": 38000,
+      "max": 52000
+    },
+    "educationRequired": "high-school",
+    "requirements": [
+      "High school diploma or equivalent",
+      "Basic computer skills",
+      "Ability to type 40 WPM"
+    ],
+    "tags": {
+      "interests": ["office", "helping", "organization"],
+      "strengths": ["communication", "attention-to-detail"],
+      "pathway": ["clerical", "student-assistant"],
+      "workType": ["indoor"]
+    },
+    "description": "Provides clerical support for state departments including filing, data entry, and customer service. This entry-level position offers on-the-job training and opportunities for advancement.",
+    "applicationSteps": [
+      "Create a CalCareers account",
+      "Take the Office Assistant exam",
+      "Apply to open positions"
+    ],
+    "links": {
+      "apply": "https://www.calcareers.ca.gov/",
+      "exam": "https://www.calcareers.ca.gov/"
+    }
+  },
+  {
+    "id": "state-it-technician",
+    "title": "IT Technician",
+    "departmentType": "state",
+    "departmentName": "Department of Technology",
+    "category": "technology",
+    "salaryRange": {
+      "min": 45000,
+      "max": 65000
+    },
+    "educationRequired": "certificate",
+    "requirements": [
+      "IT certificate or 6 months experience",
+      "Basic troubleshooting skills",
+      "Customer service orientation"
+    ],
+    "tags": {
+      "interests": ["technology", "problem-solving", "helping"],
+      "strengths": ["technical-skills", "analytical-thinking"],
+      "pathway": ["student-assistant", "technical"],
+      "workType": ["indoor"]
+    },
+    "description": "Provides technical support for state employees, troubleshoots hardware and software issues, and assists with IT projects.",
+    "applicationSteps": [
+      "Create a CalCareers account",
+      "Complete IT Technician exam",
+      "Submit application with resume"
+    ],
+    "links": {
+      "apply": "https://www.calcareers.ca.gov/",
+      "exam": "https://www.calcareers.ca.gov/"
+    }
+  },
+  {
+    "id": "state-parks-worker",
+    "title": "Parks & Recreation Worker",
+    "departmentType": "state",
+    "departmentName": "Department of Parks and Recreation",
+    "category": "public-service",
+    "salaryRange": {
+      "min": 35000,
+      "max": 48000
+    },
+    "educationRequired": "high-school",
+    "requirements": [
+      "High school diploma",
+      "Physical fitness",
+      "Ability to work outdoors"
+    ],
+    "tags": {
+      "interests": ["outdoors", "nature", "public-service"],
+      "strengths": ["physical-fitness", "teamwork"],
+      "pathway": ["seasonal", "entry-level"],
+      "workType": ["outdoor"]
+    },
+    "description": "Maintains state parks, assists visitors, and helps with recreational programs. Great for those who enjoy working outdoors and serving the public.",
+    "applicationSteps": [
+      "Create a CalCareers account",
+      "Apply for seasonal positions",
+      "Complete interview process"
+    ],
+    "links": {
+      "apply": "https://www.calcareers.ca.gov/"
+    }
+  }
+]

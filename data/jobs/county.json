@@ -1,0 +1,34 @@
+[
+  {
+    "id": "county-health-aide",
+    "title": "Health Aide Assistant",
+    "departmentType": "county",
+    "departmentName": "County Health Department",
+    "category": "healthcare",
+    "salaryRange": {
+      "min": 42000,
+      "max": 60000
+    },
+    "educationRequired": "high-school",
+    "requirements": [
+      "High school diploma",
+      "Compassion and empathy",
+      "Bilingual preferred (training available)"
+    ],
+    "tags": {
+      "interests": ["healthcare", "helping", "community"],
+      "strengths": ["communication", "empathy"],
+      "pathway": ["entry-level", "student-assistant"],
+      "workType": ["indoor", "outdoor"]
+    },
+    "description": "Assists with public health programs, community outreach, and health education. Great pathway to nursing or social work careers.",
+    "applicationSteps": [
+      "Check county HR portal",
+      "Complete application",
+      "Interview with department"
+    ],
+    "links": {
+      "apply": "#"
+    }
+  }
+]

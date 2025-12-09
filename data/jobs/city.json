@@ -1,0 +1,35 @@
+[
+  {
+    "id": "city-parks-assistant",
+    "title": "Parks & Recreation Assistant",
+    "departmentType": "city",
+    "departmentName": "City Parks Department",
+    "category": "public-service",
+    "salaryRange": {
+      "min": 18,
+      "max": 22,
+      "hourly": true
+    },
+    "educationRequired": "high-school",
+    "requirements": [
+      "High school diploma or equivalent",
+      "Ability to work with youth",
+      "First aid certification (training provided)"
+    ],
+    "tags": {
+      "interests": ["outdoors", "helping", "youth"],
+      "strengths": ["communication", "leadership"],
+      "pathway": ["seasonal", "entry-level"],
+      "workType": ["outdoor", "indoor"]
+    },
+    "description": "Assists with city park programs, youth activities, and community events. Flexible scheduling perfect for students.",
+    "applicationSteps": [
+      "Check city HR website",
+      "Submit online application",
+      "Attend group interview"
+    ],
+    "links": {
+      "apply": "#"
+    }
+  }
+]
